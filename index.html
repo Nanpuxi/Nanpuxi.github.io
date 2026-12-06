@@ -193,6 +193,76 @@ opacity: 0;
 transform: translateY(16px);
 animation: fadeUp 0.7s ease-out 0.45s forwards;
 }
+.birthday-banner {
+display: inline-flex;
+align-items: center;
+justify-content: center;
+gap: 8px;
+margin: 0 auto 28px;
+padding: 10px 18px;
+border: 1px solid #ffd6a8;
+border-radius: 999px;
+background: linear-gradient(135deg, #fff6ea, #ffe5ca);
+color: #b95f00;
+font-size: 14px;
+font-weight: 700;
+letter-spacing: 0.2px;
+opacity: 0;
+transform: translateY(14px);
+animation: fadeUp 0.7s ease-out 0.5s forwards;
+box-shadow: 0 6px 18px rgba(185, 95, 0, 0.12);
+}
+html[data-theme="dark"] .birthday-banner {
+border-color: #604324;
+background: linear-gradient(135deg, #38291a, #49331f);
+color: #ffc27a;
+box-shadow: 0 6px 18px rgba(0, 0, 0, 0.22);
+}
+.birthday-banner .birthday-icon {
+font-size: 18px;
+}
+#birthdayDialog {
+width: min(420px, calc(100vw - 32px));
+margin: auto;
+padding: 28px 24px 22px;
+border: 1px solid #ffd6a8;
+border-radius: 18px;
+background: var(--bg);
+color: var(--text);
+text-align: center;
+box-shadow: 0 18px 60px rgba(0, 0, 0, 0.22);
+}
+#birthdayDialog::backdrop {
+background: rgba(15, 15, 18, 0.55);
+backdrop-filter: blur(3px);
+}
+#birthdayDialog .birthday-dialog-icon {
+display: block;
+margin-bottom: 8px;
+font-size: 36px;
+}
+#birthdayDialog h2 {
+margin-bottom: 8px;
+font-size: 21px;
+}
+#birthdayDialog p {
+color: var(--text-soft);
+font-size: 15px;
+}
+#birthdayDialog button {
+margin-top: 20px;
+padding: 9px 24px;
+border: 0;
+border-radius: 999px;
+background: #e88b36;
+color: #fff;
+font: inherit;
+font-weight: 700;
+cursor: pointer;
+}
+#birthdayDialog button:hover {
+background: #d9771d;
+}
 .tags {
 display: flex;
 flex-wrap: wrap;
@@ -504,6 +574,26 @@ transition: color .2s, background .2s;
 color: var(--text-soft);
 background: rgba(255,255,255,0.04);
 }
+
+/* ===== 嵌入外部页面 ===== */
+.embed-wrap {
+  margin: 0 auto 56px;
+  max-width: 680px;
+  text-align: left;
+}
+.embed-frame {
+  width: 100%;
+  height: 70vh;
+  min-height: 420px;
+  border: 1px solid var(--card-border);
+  border-radius: 12px;
+  background: var(--card-bg);
+}
+.embed-tip {
+  font-size: 12px;
+  color: var(--text-faint);
+  margin-top: 8px;
+}
 </style>
 </head>
 <body>
@@ -514,9 +604,16 @@ background: rgba(255,255,255,0.04);
 <span>检测到网站更新<br>正在刷新</span>
 </div>
 
+<dialog id="birthdayDialog" aria-labelledby="birthdayDialogTitle">
+<span class="birthday-dialog-icon" aria-hidden="true">🎂</span>
+<h2 id="birthdayDialogTitle">快去祝UP生日快乐</h2>
+<p>12月12日是UP主南浦Xi的生日！</p>
+<button type="button" id="closeBirthdayDialog">知道啦</button>
+</dialog>
+
 <!-- 导航栏 -->
 <nav class="nav">
-<a href="/" class="nav-brand">2.6</a>
+<a href="/" class="nav-brand">2.6.3</a>
 <div class="nav-links">
 <a href="#about" class="nav-anchor">关于我</a>
 <a href="sponsor.html" class="nav-anchor">赞助</a>
@@ -532,6 +629,10 @@ background: rgba(255,255,255,0.04);
 <!-- Hero -->
 <h1 class="hero-title">南浦Xi</h1>
 <p class="hero-sub">我是南浦Xi喵</p>
+<div class="birthday-banner">
+<span class="birthday-icon">🎂</span>
+<span>12月12日是UP主南浦Xi的生日！</span>
+</div>
 <div class="tags">
 <span class="tag">3C成员</span>
 <span class="tag">小up主</span>
@@ -617,6 +718,31 @@ background: rgba(255,255,255,0.04);
 </div>
 
 
+<!-- 东璨入口（对方站点禁止 iframe 嵌入，改为卡片跳转） -->
+<div id="dontsan">
+<p class="section-title">我加入的世界观</p>
+<div class="card-grid">
+<a href="http://dontsan.whjmctshb.com/#/u/Nanpuxi" target="_blank" rel="noopener" class="card">
+<div class="card-header">
+<span class="card-icon">东</span>
+<span class="card-title">我的东璨主页</span>
+<span class="card-badge card-badge-new">啦啦啦</span>
+</div>
+<p class="card-desc">labubu</p>
+</a>
+
+<a href="https://www.tharmcthay.com/#/u/%E5%8D%97%E6%B5%A6Xi" target="_blank" rel="noopener" class="card">
+<div class="card-header">
+<span class="card-icon">3C</span>
+<span class="card-title">我的3C主页</span>
+<span class="card-badge card-badge-new">喵喵喵</span>
+</div>
+<p class="card-desc">latutu</p>
+</a>
+
+</div>
+</div>
+
 <!-- 更新日志（由 updates.js 渲染） -->
 <div id="updates">
 <p class="section-title">更新日志</p>
@@ -684,6 +810,15 @@ background: rgba(255,255,255,0.04);
 <div class="toast" id="toast"></div>
 
 <script>
+// ===== 生日弹窗 =====
+(function () {
+const dialog = document.getElementById('birthdayDialog');
+const closeButton = document.getElementById('closeBirthdayDialog');
+if (!dialog || !closeButton) return;
+closeButton.addEventListener('click', () => dialog.close());
+dialog.showModal();
+})();
+
 // ===== 点击复制功能 =====
 document.querySelectorAll('.copy-card').forEach(card => {
 card.addEventListener('click', () => {

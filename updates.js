@@ -6,6 +6,13 @@ window.UPDATE_LOG = {
      {
        
       author: '南浦Xi',
+      version: '2.6.3',
+      date: '2026/12/6',
+      content: '添加了分类 我加入的世界观 ，方便查看我加入的世界观。'
+    },
+     {
+       
+      author: '南浦Xi',
       version: '2.6',
       date: '2026/11/27',
       content: '添加了 subway-view 项目，简称sv，是一个地铁线路图查看器，支持在网页上查看地铁线路图。'
