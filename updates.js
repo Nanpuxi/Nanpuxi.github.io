@@ -3,6 +3,13 @@ window.UPDATE_LOG = {
   alert: '⚠️ 遇到意外情况，请加站主QQ 3906951201 反馈问题，或在 GitHub 提交 Issue',
 
   list: [
+    {
+       
+      author: '南浦Xi',
+      version: '2.6.4',
+      date: '2026/12/11',
+      content: '以后nanpuxi.github.io为测试版，正式版为nanpuxi.com，nanpuxi.github.io会不定期更新，nanpuxi.top。'
+    },
      {
        
       author: '南浦Xi',

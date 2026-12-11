@@ -355,6 +355,20 @@ transition: transform .25s ease;
 }
 .card:hover .card-badge { transform: scale(1.08); }
 .card-badge-new { background: var(--badge-bg); color: var(--text); }
+.card-disabled {
+cursor: not-allowed;
+pointer-events: none;
+opacity: 0.65;
+animation: none;
+}
+.card-disabled:hover {
+transform: none;
+box-shadow: none;
+border-color: var(--card-border);
+background: var(--card-bg);
+}
+.card-disabled:hover .card-icon { transform: none; }
+.card-disabled:hover .card-badge { transform: none; }
 
 /* ===== 社群卡片 ===== */
 .copy-card { cursor: pointer; position: relative; overflow: hidden; }
@@ -613,7 +627,7 @@ background: rgba(255,255,255,0.04);
 
 <!-- 导航栏 -->
 <nav class="nav">
-<a href="/" class="nav-brand">2.6.3</a>
+<a href="/" class="nav-brand">2.6.4</a>
 <div class="nav-links">
 <a href="#about" class="nav-anchor">关于我</a>
 <a href="sponsor.html" class="nav-anchor">赞助</a>
@@ -651,14 +665,15 @@ background: rgba(255,255,255,0.04);
 </div>
 <p class="card-desc">帮Au宣传</p>
 </a>
-<a href="editor/editor.html" class="card">
+<div class="card card-disabled" aria-disabled="true" title="文件库已关闭">
 <div class="card-header">
 <span class="card-icon">📁</span>
 <span class="card-title">文件库</span>
 <span class="card-badge card-badge-new">NEW</span>
+<span class="card-badge">已关闭</span>
 </div>
 <p class="card-desc">要用VPN不然很卡</p>
-</a>
+</div>
 </div>
 </div>
 
