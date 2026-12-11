@@ -8,7 +8,7 @@ window.UPDATE_LOG = {
       author: '南浦Xi',
       version: '2.6.4',
       date: '2026/12/11',
-      content: '以后nanpuxi.github.io为测试版，正式版为nanpuxi.com，nanpuxi.github.io会不定期更新，nanpuxi.top。'
+      content: '以后nanpuxi.github.io为测试版，正式版为nanpuxi.top，nanpuxi.github.io会不定期更新。'
     },
      {
        
