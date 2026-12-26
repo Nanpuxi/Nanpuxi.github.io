@@ -3,6 +3,7 @@ import { onBeforeUnmount, onMounted, ref } from 'vue'
 import SiteNav from '../components/SiteNav.vue'
 import SiteFooter from '../components/SiteFooter.vue'
 import BackToTop from '../components/BackToTop.vue'
+import TypingText from '../components/TypingText.vue'
 import { updateLog } from '../data/updates'
 
 defineProps({ theme: { type: String, required: true } })
@@ -65,7 +66,9 @@ onBeforeUnmount(() => clearTimeout(toastTimer))
 
     <main class="container">
       <h1 class="hero-title">南浦Xi</h1>
-      <p class="hero-sub">欢迎来到我的主页</p>
+      <div class="hero-sub">
+        <TypingText />
+      </div>
 
       <div class="tags">
         <span v-for="tag in ['3C成员', '小up主', '平浪风云成员', '讲题博主']" :key="tag" class="tag">{{ tag }}</span>

@@ -2,26 +2,46 @@
 
 Vue 3 + Vite 实现的个人主页。
 
-## 开发
+## 🧭 快速导航
 
-```powershell
-npm install
-npm run dev
-```
+<details open>
+<summary>展开目录</summary>
 
-## 构建
+- [✨ 网站导航](#Nanpuxi的网站导航)
+- [🎨 页面长什么样](#-页面长什么样)
+- [🛠 技术栈](#-技术栈)
+- [🚀 本地预览](#-本地预览)
+- [🧩 页面结构](#-页面结构)
+- [✏️ 怎么改内容](#️-怎么改内容)
+- [📦 部署](#-部署)
+- [🗓 更新日志](#-更新日志)
+- [📄 License](#-license)
 
-```powershell
-npm run build
-npm run preview
-```
+</details>
 
-构建产物位于 `dist/`。主站页面和子站入口均由 Vue Router 管理。
 
-## 部署到 GitHub Pages
 
-`.github/workflows/deploy.yml` 会在推送到 `main` / `master` 或手动触发时构建并发布 `dist/`；Pull Request 仅运行构建验证。
+# Nanpuxi的网站导航
+网址：<a href="https://nanpuxi.top" >点击进入</a>
 
-网站页面每分钟检查一次部署版本；检测到更新后会显示提示，并在 5 秒后自动刷新，也可以立即刷新。主站和 `public/legacy` 下的独立页面均会启用此功能。
+南浦RMP（NPRMP）网址：<a href="https://rmp.nanpuxi.top" >点击进入</a>
 
-首次部署前，在 GitHub 仓库的 **Settings → Pages → Build and deployment** 中将 **Source** 设为 **GitHub Actions**。如果仓库使用不同的默认分支，请把对应分支加入工作流触发列表。
+南浦AARC（NPRC）网址：<a href="https://nprc.nanpuxi.top" >点击进入</a>
+
+<a href="https://b23.tv/L2xW0pC" >Bilibili链接</a>
+
+<a href="https://github.com/Nanpuxi" >我的github主页</a>
+
+## 遇到bug如何解决
+有bug是正常现象，大家可以进入github仓库提交issue
+
+主站仓库：<a href="https://github.com/Nanpuxi/Nanpuxi.github.io" >点击进入  </a>  <a href="https://github.com/Nanpuxi/Nanpuxi.github.io/issues" >提交issue</a>
+
+NPRMP仓库：<a href="https://github.com/Nanpuxi/rmp" >点击进入</a>  <a href="https://github.com/Nanpuxi/rmp/issues" >提交issue</a>
+
+NPRC仓库：<a href="https://github.com/Nanpuxi/NPRC" >点击进入</a>  <a href="https://github.com/Nanpuxi/NPRC/issues" >提交issue</a>
+
+## 什么？GitHub打不开？那我们就要一款合适的工具了
+
+<a href="https://ikuuu.top/user/tutorial" >点击下载NB工具</a>
+

@@ -1,6 +1,7 @@
 import { createRouter, createWebHistory } from 'vue-router'
 import HomePage from '../pages/HomePage.vue'
 import SponsorPage from '../pages/SponsorPage.vue'
+import AdvertisingPage from '../pages/AdvertisingPage.vue'
 import InfoPage from '../pages/InfoPage.vue'
 import Game2048Page from '../pages/apps/Game2048Page.vue'
 import CalculatorPage from '../pages/apps/CalculatorPage.vue'
@@ -9,6 +10,7 @@ import SubsitePage from '../pages/apps/SubsitePage.vue'
 const routes = [
   { path: '/', name: 'home', component: HomePage },
   { path: '/sponsor.html', name: 'sponsor', component: SponsorPage },
+  { path: '/advertising.html', name: 'advertising', component: AdvertisingPage },
   { path: '/about.html', name: 'about', component: InfoPage, props: { page: 'about' } },
   { path: '/privacy.html', name: 'privacy', component: InfoPage, props: { page: 'privacy' } },
   { path: '/contact.html', name: 'contact', component: InfoPage, props: { page: 'contact' } },
