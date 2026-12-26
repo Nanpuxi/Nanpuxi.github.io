@@ -1,7 +1,10 @@
 <script setup>
+import { updateLog } from '../data/updates'
+
+const latestVersion = updateLog.list[0]?.version || ''
+
 defineProps({
   theme: { type: String, required: true },
-  brand: { type: String, default: '南浦Xi' },
   active: { type: String, default: '' }
 })
 
@@ -10,7 +13,7 @@ defineEmits(['toggle-theme'])
 
 <template>
   <nav class="nav">
-    <RouterLink to="/" class="nav-brand">{{ brand }}</RouterLink>
+    <RouterLink to="/" class="nav-brand">{{ latestVersion }}</RouterLink>
     <div class="nav-links">
       <RouterLink v-if="active !== 'home'" to="/" class="nav-anchor">首页</RouterLink>
       <RouterLink v-else to="/#about" class="nav-anchor">关于我</RouterLink>

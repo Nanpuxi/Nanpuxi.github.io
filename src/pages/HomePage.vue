@@ -15,7 +15,7 @@ const expanded = ref(false)
 
 const projects = [
   { icon: '🔗', title: 'AARC', desc: '帮Au宣传', href: 'https://aarc.jowei19.com', external: true },
-  { icon: '📁', title: '文件库', desc: '要用VPN不然很卡', disabled: true, badges: ['NEW', '已关闭'] },
+ 
   { icon: '🎵', title: '南浦RMP', desc: '暂时没会员', href: 'https://rmp.nanpuxi.top', external: true, badges: ['好用'] }
 ]
 
