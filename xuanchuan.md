@@ -16,7 +16,7 @@
 > 你可以给我发邮件呀。nanpuxi@qq.com
 > 勇闯无人区。
 > 勇闯有人区。
-> 本次列车终点站：浔峰岗。
+> 本次列车终点站为：浔峰岗。
 > The destination of this train is Xunfenggang.
 > 打广告可以找我，我可以把你弄到这。
 > 欢迎来到我的网站。”
