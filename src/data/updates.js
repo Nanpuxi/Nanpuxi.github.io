@@ -2,6 +2,7 @@ export const updateLog = {
   alert: '⚠️ 遇到意外情况，请加站主QQ 3906951201 反馈问题，或在 GitHub 提交 Issue',
   list: [
 
+    { author: '南浦Xi', version: '2.8.3', date: '2026/12/27', content: '1.修复了一些已知问题 ' },
     { author: '南浦Xi', version: '2.8.2', date: '2026/12/27', content: '1.修复了README.md快速导航按了没反应的问题' },
     { author: '南浦Xi', version: '2.8.1', date: '2026/12/26', content: '增加了广告合作页面' },
     { author: '南浦Xi', version: '2.8', date: '2026/12/26', content: '整体架构从html改为vue+vite' },
